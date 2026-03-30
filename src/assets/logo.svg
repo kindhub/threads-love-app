@@ -1,0 +1,26 @@
+<svg width="67" height="63" viewBox="0 0 67 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logo_main" x1="12" y1="12" x2="48" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6560"/>
+      <stop offset="1" stop-color="#FFB574"/>
+    </linearGradient>
+    <linearGradient id="logo_accent" x1="44" y1="27" x2="64" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD9EC"/>
+      <stop offset="0.69" stop-color="#FF898B"/>
+      <stop offset="1" stop-color="#FF6560"/>
+    </linearGradient>
+    <clipPath id="logo_clip">
+      <rect width="45.7914" height="45.7914" fill="white" transform="translate(0 22.8957) rotate(-30)"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#logo_clip)">
+    <path
+      d="M38.8331 10.6319C37.5017 10.2748 36.1129 10.1836 34.7462 10.3633C33.3795 10.5431 32.0616 10.9904 30.8678 11.6796C29.674 12.3689 28.6277 13.2866 27.7887 14.3803C26.9496 15.474 26.3343 16.7224 25.9778 18.054L25.2375 20.8167L22.4748 20.0764C19.7859 19.3559 16.9209 19.7331 14.51 21.125C12.0992 22.5169 10.34 24.8095 9.61952 27.4984C8.89902 30.1874 9.2762 33.0524 10.6681 35.4632C12.06 37.8741 14.3526 39.6332 17.0415 40.3537L19.8043 41.094L40.0816 46.5273L45.5149 26.25L46.2551 23.4872C46.6122 22.1558 46.7035 20.7671 46.5237 19.4004C46.344 18.0336 45.8967 16.7157 45.2074 15.5219C44.5182 14.3281 43.6005 13.2818 42.5068 12.4428C41.413 11.6037 40.1647 10.9884 38.8331 10.6319Z"
+      fill="url(#logo_main)"
+    />
+    <path
+      d="M44.4411 47.3977L50.1122 26.981L54.6948 35.6988L63.9381 39.099L44.4411 47.3977Z"
+      fill="url(#logo_accent)"
+    />
+  </g>
+</svg>

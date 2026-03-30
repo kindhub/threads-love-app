@@ -1,0 +1,91 @@
+// ── Design tokens extracted pixel-perfect from SVG references ──
+
+// Screen
+$screen-width: 390px;
+$screen-height: 724px;
+
+// Colors
+$color-bg-dark: #000000;
+$color-bg-light: #ffffff;
+
+$color-text-heading-dark: #ffd9ec;
+$color-text-heading-light: #262626;
+$color-text-accent: #ff6560;
+$color-text-muted: #8d8d93;
+$color-text-button: #ffffff;
+
+// Pattern
+$color-pattern-dark: #ffd9ec;  // at opacity 0.04
+$color-pattern-light: #000000; // at opacity 0.04
+
+// Pill controls
+$color-pill-bg-dark: #121212;
+$color-pill-border-dark: #424242;
+$color-pill-bg-light: #ffffff;
+$color-pill-border-light: #d3d3d3;
+
+// Toggle active
+$color-toggle-active: #ff6560;
+
+// Input
+$color-input-bg: #e4e4e4;
+$color-input-border: #d3d3d3;
+$color-input-placeholder: #8d8d93;
+
+// Glow
+$color-glow: #ffd9ec;
+
+// Gradients
+$gradient-cta: linear-gradient(126deg, #feae97 8.96%, #ff6761 54.39%, #ffb26f 93.34%);
+
+// CTA shadow (card + primary buttons)
+$shadow-button: 0 10px 28px 0 rgba(255, 108, 98, 0.5), 0 -1px 4px 0 rgba(255, 255, 255, 0.6) inset,
+  0 1px 2px 0 #ff6a63;
+
+// Border radii
+$radius-pill: 15.5px;   // pill controls height/2 = 31/2
+$radius-button: 16px;   // CTA button
+$radius-input: 16px;    // input fields
+$radius-card: 16px;
+
+// Spacing — from SVG measurements
+$spacing-side: 28px;    // button x position
+$spacing-top-controls: 26.5px; // pill y center
+$spacing-logo-center-y: 172px;
+
+// Typography (approximate from SVG path heights)
+$font-heading: 28px;
+$font-title: 17px;
+$font-body: 9px;      // small body
+$font-button: 17px;   // button text
+
+// CSS Custom Properties
+:root {
+  --bg: #{$color-bg-light};
+  --text-heading: #{$color-text-heading-light};
+  --text-accent: #{$color-text-accent};
+  --text-muted: #{$color-text-muted};
+  --pattern-color: #{$color-pattern-light};
+  --pill-bg: #{$color-pill-bg-light};
+  --pill-border: #{$color-pill-border-light};
+  --pill-text: #262626;
+  --pill-icon: #8d8d93;
+  --input-bg: #{$color-input-bg};
+  --input-border: #{$color-input-border};
+  --toggle-active: #{$color-toggle-active};
+}
+
+[data-theme='dark'] {
+  --bg: #{$color-bg-dark};
+  --text-heading: #{$color-text-heading-dark};
+  --text-accent: #{$color-text-accent};
+  --text-muted: #{$color-text-muted};
+  --pattern-color: #{$color-pattern-dark};
+  --pill-bg: #{$color-pill-bg-dark};
+  --pill-border: #{$color-pill-border-dark};
+  --pill-text: #ffffff;
+  --pill-icon: #8d8d93;
+  --input-bg: #1e1e1e;
+  --input-border: #424242;
+  --toggle-active: #{$color-toggle-active};
+}

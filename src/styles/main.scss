@@ -1,0 +1,30 @@
+// Import tokens for components to use
+@use 'tokens' as *;
+
+// Telegram WebView / mobile: предотвращение горизонтального скролла и safe-area
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+#app {
+  overflow-x: hidden;
+  width: 100%;
+  min-height: 100%;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  /** Нижний отступ контента под fixed BottomNav + индикатор «домой» */
+  --content-pad-bottom-nav: calc(120px + var(--safe-bottom));
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
